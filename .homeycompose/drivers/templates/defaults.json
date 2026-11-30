@@ -101,6 +101,12 @@
   "discovery": "beaver",
   "pair": [
     {
+      "id": "multi_split",
+      "navigation": {
+        "next": "list_devices"
+      }
+    },
+    {
       "id": "list_devices",
       "template": "list_devices",
       "navigation": {
@@ -137,12 +143,15 @@
     {
       "type": "group",
       "label": {
-        "en": "Energy",
-        "nl": "Energie"
+        "en": "Power and energy",
+        "nl": "Vermogen en energie"
       },
       "children": [
         {
           "$extends": "live_power"
+        },
+        {
+          "$extends": "multi_split_info"
         }
       ]
     },

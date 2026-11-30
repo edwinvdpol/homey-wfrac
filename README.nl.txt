@@ -5,3 +5,5 @@ De app stelt je in staat om de instellingen van je Mitsubishi Electric aircondit
 Zorg ervoor dat je airconditioners statische IP-adressen hebben op je lokale netwerk en dat ze een sterk en stabiel WiFi-signaal hebben.
 
 Deze app is niet compatibel met modellen die gebruikmaken van de nieuwere INWFIMHI001I000 Wi-Fi-adapter die wordt geconfigureerd via de AC-Cloud-app.
+
+Multi-split-systemen: als meerdere binnenunits één buitenunit delen, geeft elke binnenunit die draait het vermogen en energieverbruik van de hele buitenunit door, niet zijn eigen deel. Tel je ze op, dan wordt het verbruik dubbel (of vaker) geteld. De airco meldt niet welke binnenunits één buitenunit delen, dus de app kan dit niet corrigeren. Zet "Uitsluiten van Energy" aan in de apparaatinstellingen van alle binnenunits van dezelfde buitenunit op één na, bij voorkeur de unit die het meest draait. Zet hiervoor niet "Vermogen meten" uit. Zolang alleen uitgesloten units draaien, wordt hun verbruik niet geteld; wil je exacte cijfers, gebruik dan een aparte energiemeter op de voeding van de buitenunit.

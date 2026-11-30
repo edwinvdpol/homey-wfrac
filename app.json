@@ -1317,6 +1317,12 @@
       "discovery": "beaver",
       "pair": [
         {
+          "id": "multi_split",
+          "navigation": {
+            "next": "list_devices"
+          }
+        },
+        {
           "id": "list_devices",
           "template": "list_devices",
           "navigation": {
@@ -1409,8 +1415,8 @@
         {
           "type": "group",
           "label": {
-            "en": "Energy",
-            "nl": "Energie"
+            "en": "Power and energy",
+            "nl": "Vermogen en energie"
           },
           "children": [
             {
@@ -1425,6 +1431,15 @@
                 "en": "Asks the unit for its operating current about once a minute while it is on, to show live power. Some indoor units react oddly to this request.",
                 "nl": "Vraagt de unit ongeveer eens per minuut, terwijl hij aan staat, om zijn stroomverbruik om het vermogen te tonen. Sommige binnenunits reageren vreemd op dit verzoek."
               }
+            },
+            {
+              "id": "multi_split_info",
+              "type": "label",
+              "label": {
+                "en": "Multi-split systems",
+                "nl": "Multi-split-systemen"
+              },
+              "value": ""
             }
           ]
         },
