@@ -106,5 +106,8 @@
   },
   "1.5.3": {
     "en": "Show temperatures below zero."
+  },
+  "1.6.0": {
+    "en": "Latest WF-RAC firmware support. Energy with multi-split units explained."
   }
 }
