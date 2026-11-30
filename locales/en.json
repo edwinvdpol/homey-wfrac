@@ -12,6 +12,16 @@
     "timeout": "Device is not responding.",
     "unavailable": "Device is unavailable."
   },
+  "pair": {
+    "multi_split": {
+      "title": "Multi-split systems",
+      "text1": "If several indoor units share one outdoor unit, each indoor unit that's running reports the power and energy of the whole outdoor unit, not its own share. Adding them up counts the consumption twice or more.",
+      "text2": "For this, we recommend not turning off \"Measure live power\", but turning on \"Exclude from Energy\" in the device settings of all indoor units on the same outdoor unit except one. Keep the one that runs most. Note that consumption isn't counted while only excluded units are running."
+    }
+  },
+  "settings": {
+    "multi_split": "For this, we recommend not turning off \"Measure live power\" above, but turning on \"Exclude from Energy\" (at the bottom of this window) for all indoor units on the same outdoor unit except one. Keep the one that runs most. Note that consumption isn't counted while only excluded units are running."
+  },
   "warning": {
     "firmware": "Device with firmware __firmware__ is not supported.",
     "refused": "Device is controlled by the remote control or another app. Try again in a minute.",
