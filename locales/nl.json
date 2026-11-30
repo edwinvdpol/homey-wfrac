@@ -17,5 +17,13 @@
     "refused": "Apparaat wordt bediend met de afstandsbediening of een andere app. Probeer het over een minuut opnieuw.",
     "unregistered": "Apparaat kan niet bediend worden. Reset de WiFi module van het apparaat.",
     "vacant": "Leegstaand pand modus is aan: de unit houdt de ruimte alleen op een minimum- (of maximum)temperatuur. Deze gaat uit zodra je een temperatuur tussen 18 en 30 °C instelt, of leegstaand pand modus uitzet."
+  },
+  "pair": {
+    "multi_split": {
+      "title": "Multi-split-systemen",
+      "text1": "Als meerdere binnenunits één buitenunit delen, geeft elke binnenunit die draait het vermogen en energieverbruik van de hele buitenunit door, niet zijn eigen deel. Tel je ze op, dan wordt het verbruik dubbel (of vaker) geteld.",
+      "text2": "Gebruik hiervoor niet \"Vermogen meten\", maar zet \"Uitsluiten van Energy\" aan in de apparaatinstellingen van alle binnenunits van dezelfde buitenunit op één na. Houd de unit aan die het meest draait. Let op: zolang alleen uitgesloten units draaien, wordt het verbruik niet geteld.",
+      "settings2": "Gebruik hiervoor niet \"Vermogen meten\" hierboven, maar zet \"Uitsluiten van Energy\" (onderaan deze pagina) aan op alle binnenunits van dezelfde buitenunit op één na. Houd de unit aan die het meest draait. Let op: zolang alleen uitgesloten units draaien, wordt het verbruik niet geteld."
+    }
   }
 }
