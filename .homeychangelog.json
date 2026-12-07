@@ -109,5 +109,8 @@
   },
   "1.6.0": {
     "en": "Latest WF-RAC firmware support. Energy with multi-split units explained."
+  },
+  "1.6.1": {
+    "en": "Smooth out account management."
   }
 }
