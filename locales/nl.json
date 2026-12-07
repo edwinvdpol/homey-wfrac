@@ -9,6 +9,7 @@
     "not_supported": "Apparaat is niet ondersteund.",
     "operator_id": "Apparaat heeft geen operator ID. Verwijder dit apparaat en voeg deze opnieuw toe.",
     "protocol": "Apparaat ondersteunt geen beveiligde verbindingen. Schakel beveiligde verbindingen uit in de apparaatinstellingen.",
+    "refused": "Apparaat weigert de verbinding. Duurt dit langer dan een uur, haal de airco dan een minuut van de stroom.",
     "timeout": "Apparaat reageert niet.",
     "unavailable": "Apparaat is niet beschikbaar."
   },

@@ -9,6 +9,7 @@
     "not_supported": "Device is not supported.",
     "operator_id": "Device is missing an operator ID. Remove this device and add it again.",
     "protocol": "Device does not support secure connections. Disable secure connection in device settings.",
+    "refused": "Device refuses the connection. If this lasts longer than an hour, disconnect the air conditioner from the power for a minute.",
     "timeout": "Device is not responding.",
     "unavailable": "Device is unavailable."
   },
