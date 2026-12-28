@@ -28,5 +28,51 @@
     "refused": "Apparaat wordt bediend met de afstandsbediening of een andere app. Probeer het over een minuut opnieuw.",
     "unregistered": "Apparaat kan niet bediend worden. Reset de WiFi module van het apparaat.",
     "vacant": "Leegstaand pand modus is aan: de unit houdt de ruimte alleen op een minimum- (of maximum)temperatuur. Deze gaat uit zodra je een temperatuur tussen 18 en 30 °C instelt, of leegstaand pand modus uitzet."
+  },
+  "widget": {
+    "select_device": "Kies een airconditioner in de instellingen van deze widget.",
+    "no_device": "Airconditioner niet gevonden. Kies deze opnieuw in de instellingen van deze widget.",
+    "target": "Ingesteld",
+    "indoor": "Binnen",
+    "outdoor": "Buiten",
+    "fan_speed": "Ventilator",
+    "airflow": "Luchtstroom",
+    "vertical": "Verticaal",
+    "horizontal": "Horizontaal",
+    "turn_on": "Aanzetten",
+    "turn_off": "Uitzetten",
+    "warmer": "Warmer",
+    "colder": "Kouder",
+    "close": "Sluiten",
+    "mode": {
+      "auto": "Auto",
+      "cool": "Koel",
+      "heat": "Warm",
+      "dry": "Droog",
+      "fan": "Lucht"
+    },
+    "position": {
+      "auto": "Auto",
+      "lowest": "Laagste",
+      "low": "Laag",
+      "normal": "Normaal",
+      "middle": "Midden",
+      "high": "Hoog",
+      "highest": "Hoogste",
+      "left": "Links",
+      "center": "Midden",
+      "right": "Rechts"
+    },
+    "status": {
+      "auto": "Actief",
+      "cool": "Koelt",
+      "heat": "Verwarmt",
+      "dry": "Droogt",
+      "fan": "Ventileert",
+      "idle": "Stand-by",
+      "off": "Uit",
+      "vacant": "Leegstaand pand modus",
+      "unavailable": "Niet bereikbaar"
+    }
   }
 }

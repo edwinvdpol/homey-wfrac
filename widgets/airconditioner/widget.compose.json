@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Air conditioner",
+    "nl": "Airconditioner"
+  },
+  "height": "160%",
+  "devices": {
+    "type": "app",
+    "singular": true,
+    "filter": {
+      "class": "airconditioning"
+    }
+  },
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/devices/:id"
+    },
+    "setState": {
+      "method": "PUT",
+      "path": "/devices/:id"
+    }
+  }
+}

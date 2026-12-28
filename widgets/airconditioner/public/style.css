@@ -1,0 +1,108 @@
+/* Designed at 400 x 640 and scaled to the width of the dashboard column (see widget.js) */
+html { overflow: hidden; }
+html, body { margin: 0; padding: 0; background: #15171a; }
+
+#widget {
+  position: relative; width: 400px; height: 640px; overflow: hidden; transform-origin: 0 0;
+  color: #fff; font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.2; user-select: none; -webkit-user-select: none;
+  --deep: #24282c;
+  background: radial-gradient(130% 62% at 50% 40%, #454a50 0%, #2c3035 52%, #15171a 100%);
+}
+#widget.auto { --deep: #2a4d22; }
+#widget.cool { --deep: #0a4579; }
+#widget.heat { --deep: #7a2a10; }
+#widget.dry { --deep: #5e4508; }
+#widget.fan { --deep: #074a4b; }
+#widget > * { position: absolute; }
+#widget [hidden] { display: none; }
+#widget b { font-weight: 600; }
+
+/* Scene */
+.wall { inset: 0; opacity: 0; transition: opacity 0.9s; }
+.wall.auto { background: radial-gradient(130% 62% at 50% 40%, #4c7c3a 0%, #2f5526 52%, #142810 100%); }
+.wall.cool { background: radial-gradient(130% 62% at 50% 40%, #3577a8 0%, #1c4c78 52%, #0a2139 100%); }
+.wall.heat { background: radial-gradient(130% 62% at 50% 40%, #b05a33 0%, #79371d 52%, #32140b 100%); }
+.wall.dry { background: radial-gradient(130% 62% at 50% 40%, #94720f 0%, #64490a 52%, #271b04 100%); }
+.wall.fan { background: radial-gradient(130% 62% at 50% 40%, #2f7a7c 0%, #17494d 52%, #092427 100%); }
+#widget.auto .wall.auto, #widget.cool .wall.cool, #widget.heat .wall.heat,
+#widget.dry .wall.dry, #widget.fan .wall.fan { opacity: 1; }
+.plaster { inset: 0; opacity: 0.45; background: url("plaster.webp") 0 0 / 100% 100%; }
+.shadow { left: 44px; top: 142px; width: 330px; height: 76px; border-radius: 40px; background: rgba(0, 0, 0, 0.55); filter: blur(20px); }
+.unit { left: 30px; top: 74px; width: 340px; height: 128px; transition: filter 0.9s; }
+.details { left: 0; top: -8px; width: 400px; height: 240px; }
+.details .glow { fill: #56e08a; opacity: 0.3; }
+.details .lamp { fill: #8dffb4; }
+#widget.off .unit { filter: brightness(0.72); }
+#widget.off #flap, #widget.off .glow { opacity: 0; }
+#widget.off .lamp { fill: #7d8186; }
+#air { left: 0; top: 0; width: 400px; height: 640px; pointer-events: none; }
+
+/* Buttons */
+#widget button {
+  -webkit-appearance: none; appearance: none; box-sizing: border-box; margin: 0; padding: 0; border: 0;
+  display: flex; align-items: center; justify-content: center; cursor: pointer; font: inherit; font-weight: 600;
+  color: #fff; background: rgba(255, 255, 255, 0.12); -webkit-tap-highlight-color: transparent;
+}
+#widget button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#widget button[aria-pressed="true"] { background: #fff; color: var(--deep); }
+#widget svg { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+#widget .details { stroke: none; }
+
+header { left: 20px; right: 20px; top: 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+header > div { min-width: 0; }
+#name { font-size: 21px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#status { margin-top: 2px; font-size: 16px; font-weight: 500; }
+#widget #power { flex: none; width: 52px; height: 52px; border-radius: 26px; background: var(--deep); }
+#widget #power[aria-pressed="true"] { background: #fff; }
+#power svg { width: 24px; height: 24px; }
+
+.temperature { left: 80px; right: 80px; top: 222px; text-align: center; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45), 0 1px 14px rgba(0, 0, 0, 0.45); }
+#label { font-weight: 600; }
+#value { font-size: 82px; font-weight: 500; line-height: 1.02; letter-spacing: -3px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#widget .step { top: 251px; width: 58px; height: 58px; border-radius: 29px; border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(0, 0, 0, 0.28); }
+.step svg { width: 26px; height: 26px; }
+#down { left: 20px; }
+#up { right: 20px; }
+.measured { left: 20px; right: 20px; top: 325px; display: flex; justify-content: center; gap: 22px; font-size: 17px; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 1px 10px rgba(0, 0, 0, 0.5); }
+#widget .measured b { font-weight: 700; }
+
+/* Controls */
+.panel {
+  left: 0; right: 0; bottom: 0; height: 284px; box-sizing: border-box; padding: 18px 20px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.14); background: rgba(0, 0, 0, 0.34);
+}
+.title { display: flex; justify-content: space-between; margin-bottom: 7px; }
+.options { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.options.wide { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#widget .options button { height: 48px; border-radius: 14px; font-size: 14px; }
+#widget .modes button { height: 68px; border-radius: 16px; flex-direction: column; gap: 5px; }
+.options svg { width: 34px; height: 34px; }
+#widget .modes svg { width: 26px; height: 26px; stroke-width: 2; }
+#widget #fan_speed svg { width: 30px; height: 30px; stroke-width: 4; }
+#widget .open { height: 56px; padding: 0 14px 0 16px; gap: 12px; border-radius: 16px; font-weight: 500; text-align: left; }
+.open > span { flex: 1; min-width: 0; }
+.open b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.open svg { flex: none; width: 24px; height: 24px; }
+
+.airflow { padding: 10px 20px 14px; background: var(--deep); }
+.airflow .title { margin-bottom: 4px; }
+#widget .airflow .options button { height: 44px; }
+#widget .airflow .options svg { stroke-width: 2.8; }
+.bar { display: flex; align-items: center; gap: 8px; }
+#widget .bar > b { flex: 1; font-size: 19px; font-weight: 700; }
+#widget .close { width: 44px; height: 44px; border-radius: 22px; }
+.close svg { width: 22px; height: 22px; }
+#widget .switch { height: 44px; padding: 0 8px 0 14px; gap: 10px; border-radius: 22px; }
+.switch i { width: 46px; height: 28px; box-sizing: border-box; padding: 3px; border-radius: 14px; display: flex; background: rgba(255, 255, 255, 0.28); }
+.switch i::after { content: ""; width: 22px; height: 22px; border-radius: 11px; background: #fff; }
+.switch[aria-checked="true"] i { justify-content: flex-end; background: #fff; }
+.switch[aria-checked="true"] i::after { background: var(--deep); }
+
+/* Unavailable, nothing to operate */
+#widget.blocked button { opacity: 0.45; pointer-events: none; }
+#message { left: 20px; right: 20px; top: 222px; font-size: 17px; line-height: 1.4; text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wall, .unit { transition: none; }
+}
