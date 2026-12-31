@@ -112,5 +112,8 @@
   },
   "1.6.1": {
     "en": "Smooth out account management."
+  },
+  "1.7.0": {
+    "en": "Added dashboard widget. Fix power usage of ZT units. Improved connection stability. "
   }
 }
