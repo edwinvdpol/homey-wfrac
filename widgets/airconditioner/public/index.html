@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="homey-widget-full">
+  <div id="widget" class="off">
+    <div class="wall auto"></div>
+    <div class="wall cool"></div>
+    <div class="wall heat"></div>
+    <div class="wall dry"></div>
+    <div class="wall fan"></div>
+    <div class="plaster"></div>
+    <div class="shadow"></div>
+    <img class="unit" src="unit.webp" alt="">
+    <svg class="details" viewBox="0 0 400 240" aria-hidden="true">
+      <defs>
+        <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4b5054"></stop>
+          <stop offset="0.4" stop-color="#b4b8bb"></stop>
+          <stop offset="1" stop-color="#f1f2f3"></stop>
+        </linearGradient>
+      </defs>
+      <path id="flap" fill="url(#shade)"></path>
+      <circle class="glow" cx="316" cy="193" r="7"></circle>
+      <circle class="lamp" cx="316" cy="193" r="2.2"></circle>
+    </svg>
+    <canvas id="air" width="200" height="320" aria-hidden="true"></canvas>
+
+    <header>
+      <div>
+        <div id="name"></div>
+        <div id="status" role="status"></div>
+      </div>
+      <button type="button" id="power">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8M6.5 6.8a8 8 0 1 0 11 0"></path></svg>
+      </button>
+    </header>
+
+    <div class="temperature">
+      <div id="label"></div>
+      <div id="value"></div>
+    </div>
+    <button type="button" class="step" id="down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+    <button type="button" class="step" id="up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+    <div class="measured">
+      <span id="indoor"></span>
+      <span id="outdoor"></span>
+    </div>
+
+    <section class="panel" id="controls">
+      <div class="options modes" id="operating_mode" role="group"></div>
+      <div>
+        <div class="title"><span data-text="fan_speed"></span><b id="fan_name"></b></div>
+        <div class="options" id="fan_speed" role="group"></div>
+      </div>
+      <button type="button" class="open" id="open">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M6 10c0 4-1 6-3 9M12 10v9M18 10c0 4 1 6 3 9"></path></svg>
+        <span><span data-text="airflow"></span><b id="airflow_name"></b></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg>
+      </button>
+    </section>
+
+    <section class="panel airflow" id="airflow" hidden>
+      <div class="bar">
+        <b data-text="airflow"></b>
+        <button type="button" class="switch" id="auto3d" role="switch"><span>3D AUTO</span><i></i></button>
+        <button type="button" class="close" id="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      </div>
+      <div>
+        <div class="title"><span data-text="vertical"></span><b id="vertical_name"></b></div>
+        <div class="options" id="vertical_position" role="group"></div>
+      </div>
+      <div>
+        <div class="title"><span data-text="horizontal"></span><b id="horizontal_name"></b></div>
+        <div class="options wide" id="horizontal_position" role="group"></div>
+      </div>
+    </section>
+
+    <div id="message" hidden></div>
+  </div>
+  <script src="air.js"></script>
+  <script src="widget.js"></script>
+</body>
+</html>
